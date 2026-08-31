@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Recomposition Workout Plan</title>
+    <style>
+        :root {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+            --accent: #38bdf8;
+            --border-color: #334155;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--accent);
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: var(--text-muted);
+            margin-bottom: 40px;
+            font-size: 0.95rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+            border: 1px solid var(--border-color);
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        .day-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .day-badge {
+            background-color: var(--accent);
+            color: #0f172a;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 10px 5px;
+            text-align: left;
+            border-bottom: 1px solid var(--border-color);
+            font-size: 0.9rem;
+        }
+
+        th {
+            color: var(--text-muted);
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 0.8rem;
+        }
+
+        .notes {
+            margin-top: 15px;
+            font-size: 0.85rem;
+            color: var(--accent);
+            background: rgba(56, 189, 248, 0.1);
+            padding: 10px;
+            border-radius: 6px;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+            .card {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Body Recomposition Plan</h1>
+        <div class="subtitle">4-Day Split | 7:00 AM - 8:00 AM</div>
+
+        <div class="grid">
+            
+            <!-- Tuesday -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="day-title">Tuesday</h2>
+                    <span class="day-badge">Upper: Chest & Back</span>
+                </div>
+                <table>
+                    <tr><th>Exercise</th><th>Sets</th><th>Reps</th></tr>
+                    <tr><td>Dumbbell Bench Press</td><td>3</td><td>8-10</td></tr>
+                    <tr><td>Barbell/Dumbbell Row</td><td>3</td><td>8-10</td></tr>
+                    <tr><td>Incline Dumbbell Press</td><td>3</td><td>10-12</td></tr>
+                    <tr><td>Lat Pulldown</td><td>3</td><td>10-12</td></tr>
+                    <tr><td>Face Pulls</td><td>3</td><td>15</td></tr>
+                    <tr><td>Bicep Curls</td><td>3</td><td>12-15</td></tr>
+                </table>
+                <div class="notes">
+                    <strong>Cardio:</strong> 15-20 min incline treadmill walk.
+                </div>
+            </div>
+
+            <!-- Wednesday -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="day-title">Wednesday</h2>
+                    <span class="day-badge">Lower Body & Core 1</span>
+                </div>
+                <table>
+                    <tr><th>Exercise</th><th>Sets</th><th>Reps</th></tr>
+                    <tr><td>Goblet Squats / Leg Press</td><td>3</td><td>8-10</td></tr>
+                    <tr><td>Romanian Deadlifts (RDLs)</td><td>3</td><td>10-12</td></tr>
+                    <tr><td>Leg Extensions</td><td>3</td><td>12-15</td></tr>
+                    <tr><td>Calf Raises</td><td>3</td><td>15-20</td></tr>
+                    <tr><td>Forearm Plank</td><td>3</td><td>45-60s</td></tr>
+                </table>
+            </div>
+
+            <!-- Friday -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="day-title">Friday</h2>
+                    <span class="day-badge">Upper: Shoulders & Arms</span>
+                </div>
+                <table>
+                    <tr><th>Exercise</th><th>Sets</th><th>Reps</th></tr>
+                    <tr><td>Seated DB Shoulder Press</td><td>3</td><td>8-10</td></tr>
+                    <tr><td>Seated Cable Row</td><td>3</td><td>10-12</td></tr>
+                    <tr><td>Lateral Raises</td><td>3</td><td>15</td></tr>
+                    <tr><td>Tricep Pushdowns</td><td>3</td><td>12-15</td></tr>
+                    <tr><td>Hammer Curls</td><td>3</td><td>12-15</td></tr>
+                    <tr><td>Push-ups</td><td>3</td><td>Failure</td></tr>
+                </table>
+                <div class="notes">
+                    <strong>Cardio:</strong> 15-20 min incline treadmill walk.
+                </div>
+            </div>
+
+            <!-- Saturday -->
+            <div class="card">
+                <div class="card-header">
+                    <h2 class="day-title">Saturday</h2>
+                    <span class="day-badge">Lower Body & Core 2</span>
+                </div>
+                <table>
+                    <tr><th>Exercise</th><th>Sets</th><th>Reps</th></tr>
+                    <tr><td>Walking Lunges / Split Squats</td><td>3</td><td>10/leg</td></tr>
+                    <tr><td>Hamstring Curls</td><td>3</td><td>12-15</td></tr>
+                    <tr><td>Leg Press</td><td>3</td><td>10-12</td></tr>
+                    <tr><td>Hanging Leg Raises / Crunch</td><td>3</td><td>12-15</td></tr>
+                    <tr><td>Russian Twists</td><td>3</td><td>20</td></tr>
+                </table>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
